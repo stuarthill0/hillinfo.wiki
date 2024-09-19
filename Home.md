@@ -2,10 +2,6 @@
 <html>
 <body>
 <h1>Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content"></div>
-* [DE - CH]
-* [EN - UK]
-* [FR - CH]
-* [IT - CH]
 
 Here I will share insights about a topic around SAP and can host an open forum where you can get answers to your questions from a software solution architect -SAPInsider Author, -SAP Ask an Expert.
 
