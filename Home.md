@@ -10,7 +10,7 @@
 ## 🚀 What?
 
 Here I will share insights about a topic around SAP and can host an open forum where you can get answers to your questions from a software solution architect -SAPInsider Author, -SAP Ask an Expert.
-* [Who am I]
+
 ![logo](https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logo.jpeg)
 
 * [CV](https://github.com/stuarthill0/hillinfo/wiki/_new) 
