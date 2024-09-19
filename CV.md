@@ -128,6 +128,10 @@ Server	HP Proliant und Blade Server (+++) Processes / Methods	ITIL v3 (++), Scru
  
    LANGUAGES 
  
-German	Mother tongue 
-English	Fluently 
-Italian	Base 
+* [DE - CH] C2
+* [EN - UK] C2 
+* [FR - CH] C2
+* [IT - CH] B2
+ 
+
+ 
