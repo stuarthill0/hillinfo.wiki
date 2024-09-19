@@ -1,24 +1,18 @@
 <!DOCTYPE html>
 <html>
 <body>
-**Menu**
-* [Who am I](https://github.com/stuarthill0/hillinfo/wiki/_new)
-![logo](https://github.com/stuarthill0/hillinfo/blob/main/img/logo.jpg)
-* [CV](https://github.com/stuarthill0/hillinfo/wiki/_new)
-
- 
-* [References](https://github.com/stuarthill0/hillinfo/wiki/_new) for the Nordics, UK, DACH are available. 
-* [Deutsch - CH](https://github.com/stuarthill0/hillinfo/wiki/_new)
-* [English - UK](https://github.com/stuarthill0/hillinfo/wiki/_new)
-* [Français - CH](https://github.com/stuarthill0/hillinfo/wiki/_new)
-* [Italiano - CH](https://github.com/stuarthill0/hillinfo/wiki/_new)
- 
-<html lang="en" dir="auto"><head><meta name="generator" content="Hugo 0.125.7"><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"><meta name="robots" content="index, follow"><header class="header"><nav class="nav"><div class="logo"><a href="https://blog.https://github.com/stuarthill0/hillinfo/.me/" accesskey="h" title="Menu">Menu</a><div class="logo-switches"><button id="theme-toggle" accesskey="t" title="(Alt + T)"><svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24" fill="none" stroke="currentcolor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path></svg><svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24" fill="none" stroke="currentcolor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></button></div></div><ul id="menu"><ul><a href="https://github.com/stuarthill0/hillinfo/archive" title="Archive"><span>Archive</span></a><li><a href="https://github.com/stuarthill0/hillinfo/search/" title="Search (Alt + /)" accesskey="/"><span>Search</span></a></li><li><a href="https://github.com/stuarthill0/hillinfo/tags/" title="Tags"><span>Tags</span></a></li></ul></nav></header><main class="main"><article class="first-entry home-info"><header class="entry-header"><h1>Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content"></div>
+<h1>Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content"></div>
+* [DE - CH]
+* [EN - UK]
+* [FR - CH]
+* [IT - CH]
 
 ## 🚀 What?
 
 Here I will share insights about a topic around SAP and can host an open forum where you can get answers to your questions from a software solution architect -SAPInsider Author, -SAP Ask an Expert.
-
+* [Who am I](https://github.com/stuarthill0/hillinfo/wiki/_new)
+![logo](https://github.com/stuarthill0/hillinfo/blob/main/img/logo.jpg)
+* [CV](https://github.com/stuarthill0/hillinfo/wiki/_new) 
 
 ### Prerequisities
 
