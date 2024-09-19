@@ -68,8 +68,9 @@ Junior Developer
  
 01.1998 – 09.1998	EADS (Space Agency) – Munich 
 Internship 
- 
-    CERTIFICATIONS & CONTINUOS LEARNING 
+
+
+CERTIFICATIONS & CONTINUOUS LEARNING 
  
 1994 – 1998	Bachelor of Science in Business Informatics 
 Hull University 
