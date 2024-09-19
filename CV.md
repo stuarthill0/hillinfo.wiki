@@ -69,15 +69,13 @@ Junior Developer
 01.1998 – 09.1998	EADS (Space Agency) – Munich 
 Internship 
  
-   TRAINING / FURTHER EDUCATION 
+    CERTIFICATIONS & CONTINUOS LEARNING 
  
 1994 – 1998	Bachelor of Science in Business Informatics 
 Hull University 
 1998 – 1998	Business Administration HP Sponsored 
 St Gallen University 
  
-    CERTIFICATIONS & CONTINUOS LEARNING 
-
 <head></head><div class="OutlineElement Ltr SCXW50075148 BCX4" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; -webkit-user-drag: none; margin: 0px; padding: 0px; -webkit-user-select: text; clear: both; cursor: text; overflow: visible; position: relative; direction: ltr; caret-color: rgba(0, 0, 0, 0.847); color: rgba(0, 0, 0, 0.847); font-family: &quot;Segoe UI&quot;, &quot;Segoe UI Web&quot;, Arial, Verdana, sans-serif; font-size: 12px;"><div class="TableContainer Ltr SCXW50075148 BCX4" style="-webkit-user-drag: none; margin: 2px 0px 2px -5px; padding: 0px; -webkit-user-select: text; overflow: visible; position: relative; display: flex; justify-content: flex-start;">
 2024    2024    2024    2024    2024    2024    2023    2023    2023    2022    2014    - | Cloud-Get started with azure OpenAI Service credential Security- AI-Implement Retrieval Augmented Generation (RAG) credential SAP-SAP on Google Cloud: Pre-Req Hands-on Labs credential Generative AI Overview for Project Managers credential Generative AI at SAP credential SAP Integration Suite and Sap Extension Suite SAP credential SAP S/4HANA Support and Success Essentials for Cloud Solutions credential Dataprotection 4.0 IAPP CIPT Kaufmann Rüdi Rechtsanwalt AG SAP SuccessFactors Employee Central Payroll Expert (SFX) credential Agile Project Delivery with Focused Build for SAP Solution Manager credential SAP HANA Engineer (200-300_R) Red Hat Certified System Administrator (RHCSA) Windows Certified System Administrator Unix Certified System Administrator
 -- | --
