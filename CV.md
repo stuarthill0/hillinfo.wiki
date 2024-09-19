@@ -131,7 +131,3 @@ Server	HP Proliant und Blade Server (+++) Processes / Methods	ITIL v3 (++), Scru
 German	Mother tongue 
 English	Fluently 
 Italian	Base 
- 
-    HOBBY 
- 
-Traveling, doing sports in general, cooking
