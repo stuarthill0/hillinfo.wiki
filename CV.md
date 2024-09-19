@@ -37,3 +37,43 @@ childcare, 70%
 Solution Architect, 100% 
 Execution of Proof of Concept (PoC) for Public Cloud (ACPC): Integrate SAP HCM with SuccessFactors SaaS using the Dell® Boomi - Cloud Connector to support external partners and customers. 
 Conducting the Proof of Concept (PoC) for HANA: responsible for the configuration and development of HANA "UI5" RDE XS & GWPA IG applications to support external partners via JDBC, SOAP, OData services. Implementation of variant configuration for SAP CRM, variant configuration in sales and PLM adaptations.
+
+"Samba" project: project management for software and systems teams "IT Services B2B" from ABAP's perspective. 
+Creation of a documentation template for system architecture and development guidelines, implementation of automated tests and support from SLOs (Service Level Objectives). 
+Role of Release Manager and responsibility for source code and introduction of new services. Optimization of system backups and changes during rebundling in SAP CRM. 
+ 
+ 
+"Electronic Patient Record" project for SAP Mobile App (iOS/Android) SAP EMR for healthcare - SAP Mobile App (iOS/Android). 
+Project management for a PoC pilot required for iPad access to the SAPs Electronic Medical Record mobile app, with mapping to the customer's backend web services (SAP OData) and the ESB managed by iEngineers. Joint development with SAP Research - product development, University of Karlsruhe (KIT) and Universitätsspital Basel. Initial resolution of database field datasets (PACS, HL7) and implementation of ESB gateway benefits, partner API REST web service endpoints, protocols, and security best practices. 
+ 
+ 
+04.2011 – 06.2012	Johnson & Johnson Switzerland Ltd – Bern 
+SAP Architect 
+Project "ERP Implementation (ASAP RDP)" 
+Design and integration for the new implementation and integration of ERP in the ambition of medical device manufacturing 
+Synthes One project, implementing Jd-Edwards-MS Dynamics with SAP ECC EHP4. 
+Capacity planning for CxO managers in accordance with Governance (GxP GAMP5, CSV) for standardization of the SAP global model. Process optimization in collaboration with the leadership team. 
+ 
+11.2007 – 03.2011	Statoil 
+SAP Basis Operation Manager per K2 Partnering/ElanIT 
+ 
+04.2006 – 10.2007	Siemens – Helsinki 
+Main 
+ 
+03.2000 – 03.2006	SAP SE – Walldorf 
+Senior Developer 
+ 
+10.1998 – 03.2000	HP GmbH – Stuttgart 
+Junior Developer 
+ 
+01.1998 – 09.1998	EADS (Space Agency) – Munich 
+Internship 
+ 
+   TRAINING / FURTHER EDUCATION 
+ 
+1994 – 1998	Bachelor of Science in Business Informatics 
+Hull University 
+1998 – 1998	Business Administration HP Sponsored 
+St Gallen University 
+ 
+    CERTIFICATIONS & CONTINUOS LEARNING 
