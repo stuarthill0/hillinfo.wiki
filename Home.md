@@ -11,7 +11,7 @@ Here I will share insights about a topic around SAP and can host an open forum w
 
 ![logo](https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logo.jpeg)
 
-* [CV](https://github.com/stuarthill0/hillinfo/wiki/_new) 
+* [CV](https://github.com/stuarthill0/hillinfo/wiki/CV) 
 
 ### Prerequisities
 
