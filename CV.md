@@ -94,17 +94,7 @@ Red Hat Certified System Administrator (RHCSA)
 Windows Certified System Administrator 
 Unix Certified System Administrato
 
-   2024 
-   2024 
-   2024 
-   2024 
-   2023 
-   2023 
-   2023 
-   2022 
-   2014 
-   - 
- 
+   2024  
  
 Cloud-Get started with azure OpenAI Service credential 
 Security- 
