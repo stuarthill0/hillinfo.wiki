@@ -76,8 +76,24 @@ CERTIFICATIONS & CONTINUOUS LEARNING
 Hull University 
 1998 – 1998	Business Administration HP Sponsored 
 St Gallen University 
- 
-   2024 
+
+2024:
+Cloud-Get started with azure OpenAI Service credential 
+Security- 
+AI-[Implement Retrieval Augmented Generation (RAG)](https://learn.microsoft.com/en-gb/users/stuarthill-5252/achievements/8ats2y9w?ref=https%3A%2F%2Fwww.linkedin.com%2F) [credential](https://learn.microsoft.com/en-gb/users/stuarthill-5252/achievements/8ats2y9w?ref=https%3A%2F%2Fwww.linkedin.com%2F) 
+SAP-[SAP on Google Cloud: Pre-Req Hands-on Labs](https://www.cloudskillsboost.google/public_profiles/47058018-e60c-489b-9148-2647deccbcfe/badges/9405798?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) [credential](https://www.cloudskillsboost.google/public_profiles/47058018-e60c-489b-9148-2647deccbcfe/badges/9405798?utm_medium=social&utm_source=linkedin&utm_campaign=ql-social-share) 
+[Generative AI Overview for Project Managers](https://www.credly.com/badges/a2501466-4c10-4b36-8e59-bc25a4fa89f1) [credential](https://www.credly.com/badges/a2501466-4c10-4b36-8e59-bc25a4fa89f1) 
+[Generative AI at SAP](https://open.sap.com/verify/xinif-husiz-nivid-kebyn-potas) [credential](https://open.sap.com/verify/xinif-husiz-nivid-kebyn-potas) 
+[SAP Integration Suite and Sap Extension Suite SAP](https://saplearninghub.plateau.com/learning/report/getBackgroundReport.do?jobID=0f8a8a12-c58d-41ee-88bb-598f1b966e24) [credential](https://saplearninghub.plateau.com/learning/report/getBackgroundReport.do?jobID=0f8a8a12-c58d-41ee-88bb-598f1b966e24) 
+[SAP S/4HANA Support and Success Essentials for Cloud Solutions](https://saplearninghub.plateau.com/learning/user/report/runCertificateCompletionReport.do?OWASP_CSRFTOKEN=IYSZ-GUX3-TH4T-YOTU-HE9K-FNR1-4XAB-IKTZ) [credential](https://saplearninghub.plateau.com/learning/user/report/runCertificateCompletionReport.do?OWASP_CSRFTOKEN=IYSZ-GUX3-TH4T-YOTU-HE9K-FNR1-4XAB-IKTZ) 
+Dataprotection 4.0 IAPP CIPT Kaufmann Rüdi Rechtsanwalt AG 
+[SAP SuccessFactors Employee Central Payroll Expert (SFX)](https://www.credly.com/badges/f7e3702e-0e2c-4b24-9f47-1b10bad66118/linked_in_profile) [credential](https://www.credly.com/badges/f7e3702e-0e2c-4b24-9f47-1b10bad66118/linked_in_profile) 
+Agile Project Delivery with Focused Build for SAP Solution Manager [credential](https://open.sap.com/verify/xidid-pedus-lyvuc-vehal-cabof) 
+SAP HANA Engineer (200-300_R) 
+Red Hat Certified System Administrator (RHCSA) 
+Windows Certified System Administrator 
+Unix Certified System Administrato
+
    2024 
    2024 
    2024 
