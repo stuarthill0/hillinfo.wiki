@@ -3,6 +3,7 @@
 <body>
 **Menu**
 * [Who am I](https://github.com/stuarthill0/hillinfo/wiki/_new)
+![logo](https://github.com/stuarthill0/hillinfo/blob/main/img/logo.jpg)
 * [CV](https://github.com/stuarthill0/hillinfo/wiki/_new)
 You will find a range of further positions and locations listed in the link above. 
 * [References](https://github.com/stuarthill0/hillinfo/wiki/_new) for the Nordics, UK, DACH are available. 
