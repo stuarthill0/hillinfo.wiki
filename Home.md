@@ -5,7 +5,7 @@
 
 Here I will share insights about a topic around SAP and can host an open forum where you can get answers to your questions from a software solution architect -SAPInsider Author, -SAP Ask an Expert.
 
-<img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logo.jpeg" width="48">
+<img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logo.jpeg" width="200">
 
 * [CV](https://github.com/stuarthill0/hillinfo/wiki/CV) 
 
