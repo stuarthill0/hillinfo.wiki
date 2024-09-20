@@ -10,7 +10,7 @@ Here I will share insights about a topic around SAP and can host an open forum w
 * [CV](https://github.com/stuarthill0/hillinfo/wiki/CV) 
 * [Video](http://www.youtube.com/watch?feature=player_embedded&v=SCN")
 
-### #SAP S/4HANA <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/ApprovedChanges.svg"> #SAP R/3, NetWeaver <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/ApprovedChangesGrey.svg">  #Administration SAP Basis <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/StarredRepositoryYellow.svg">  #Release, Change Management  <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/StarredRepository.svg">
+### #SAP S/4HANA #SAP R/3, NetWeaver #Administration SAP Basis #Release, Change Management
 
 ### Current initiatives (programs, projects, recent related certificates)
 
