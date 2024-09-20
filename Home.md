@@ -13,7 +13,6 @@ Here I will share insights about a topic around SAP and can host an open forum w
 
 ### Current initiatives (programs, projects, recent related certificates)
 
-***Roadmap "construction table"
 | No | Initiative | Description | Business Outcome | Business Value | Risk | Business Capability | Solutions | Dependency | Timeline 
 | ------------- | ------------- | ----------- | ---------------- | -------------- | --------------  | -------------- | --------------
 | 1 | Monitor and manage capital expenditure | capital expenditure must be measure for return investment and allow for better modelling in case of major investments | real-time capital expenditure insights enabled | **** | ^^^^ | Capability(s) | Solutions(s)| Dependency(s) | Timeline
