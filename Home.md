@@ -11,7 +11,7 @@ Here I will share insights about a topic around SAP and can host an open forum w
 
 ### #SAP S/4HANA <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/ApprovedChanges.svg"> #SAP R/3, NetWeaver <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/ApprovedChangesGrey.svg">  #Administration SAP Basis  <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/StarredRepositoryYellow.svg">  #Release, Change Management  <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/StarredRepository.svg">
 
-### Current initiatives (programs, projects) and recent related certificates:
+### Current initiatives (programs, projects, recent related certificates)
 
 ***Roadmap "construction table"
 | No | Initiative | Description | Business Outcome | Business Value | Risk | Business Capability | Solutions | Dependency | Timeline 
