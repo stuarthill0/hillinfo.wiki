@@ -9,8 +9,7 @@ Here I will share insights about a topic around SAP and can host an open forum w
 
 * [CV](https://github.com/stuarthill0/hillinfo/wiki/CV) 
 
-### Topics related to: 
-#SAP S/4HANA <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/ApprovedChanges.svg"> #SAP R/3, NetWeaver <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/ApprovedChangesGrey.svg">  #Administration SAP Basis  <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/StarredRepositoryYellow.svg">  #Release, Change Management  <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/StarredRepository.svg">
+### #SAP S/4HANA <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/ApprovedChanges.svg"> #SAP R/3, NetWeaver <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/ApprovedChangesGrey.svg">  #Administration SAP Basis  <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/StarredRepositoryYellow.svg">  #Release, Change Management  <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/octicons/StarredRepository.svg">
 
 ### Current initiatives (programs, projects) and recent related certificates:
 
