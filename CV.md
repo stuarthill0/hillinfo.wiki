@@ -9,7 +9,8 @@ Stuart Hill
 I am Senior Solution Architect (SA) with extensive technical and managerial experience in SAP, Cloud Solutions, and DevOps, and have formal Bachelor in Computing and informal certifications (e.g., Red Hat, SAP certifications in SAP Basis Technical and Integration, cloud such as Google Kubernetes, Azure and xAI. 
  
  
-<h2>KEY ACHIEVEMENTS</Header> 
+<h2>KEY ACHIEVEMENTS</Header>
+ 
 I have diverse Project Experience, including leading teams and handling complex Global projects in Switzerland, Germany, and the UK. 
   
 <h2>CAREER PATH</Header>  
