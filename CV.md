@@ -4,9 +4,7 @@ Stuart Hill
    Nationality: CH, UK | Place of Origin: "Uster, CH" 
    LinkedIn URL https://www.linkedin.com/in/hillinfo/ 
  
-<h1>ABOUT ME</Header> 
-***
-
+<h2>ABOUT ME</Header>
  
 I am Senior Solution Architect (SA) with extensive technical and managerial experience in SAP, Cloud Solutions, and DevOps, and have formal Bachelor in Computing and informal certifications (e.g., Red Hat, SAP certifications in SAP Basis Technical and Integration, cloud such as Google Kubernetes, Azure and xAI. 
  
