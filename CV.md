@@ -8,11 +8,11 @@ Stuart Hill
  
 I am Senior Solution Architect (SA) with extensive technical and managerial experience in SAP, Cloud Solutions, and DevOps, and have formal Bachelor in Computing and informal certifications (e.g., Red Hat, SAP certifications in SAP Basis Technical and Integration, cloud such as Google Kubernetes, Azure and xAI. 
  
-I have diverse Project Experience, including leading teams and handling complex Global projects in Switzerland, Germany, and the UK. 
  
-KEY ACHIEVEMENTS 
-***  
-CAREER PATH 
+<h2>KEY ACHIEVEMENTS</Header> 
+I have diverse Project Experience, including leading teams and handling complex Global projects in Switzerland, Germany, and the UK. 
+  
+<h2>CAREER PATH</Header>  
  
 12.2022 – Today	SANITAS AG – Zurich 
 SAP Dev Lead Engineering, 100% 
