@@ -8,7 +8,8 @@ Here I will share insights about a topic around SAP and can host an open forum w
 <img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logo.jpeg" width="200">
 
 * [CV](https://github.com/stuarthill0/hillinfo/wiki/CV) 
-* [Video]<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+* [Video]
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
 " target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
