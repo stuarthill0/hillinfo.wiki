@@ -27,7 +27,7 @@ Configuration
 
 ### Payments
 
-| A | B |
+|  |  |
 | --- | --- |
 | Credit cards | --- |
 
