@@ -13,9 +13,9 @@ Highlights about SAP. I can host an open forum where you can get answers to your
 * [CV](https://github.com/stuarthill0/hillinfo/wiki/CV) 
 * [Video](http://www.youtube.com/watch?feature=player_embedded&v=SCN")
 
-###Service options
+### Service options
 
-| A | B | 
+|  |  | 
 | ------------- | ------------- |
 | SAP S/4HANA | SAP R/3 NetWeaver | 
 | Administration SAP Basis | Release, Change Management |
