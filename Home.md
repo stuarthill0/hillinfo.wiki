@@ -5,8 +5,7 @@
  
 <h2>Highlights</Header>
 
-From the business
-Highlights about SAP. I can host an open forum where you can get answers to your questions from a software solution architect -SAPInsider Author, -SAP Ask an Expert.
+From the SAP business, I can host an open forum where you can get answers to your questions from a software solution architect -SAPInsider Author, -SAP Ask an Expert.
 
 <img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logo.jpeg" width="200">
 
