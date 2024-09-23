@@ -32,9 +32,11 @@ Configuration
 | Credit cards | --- |
 
 
-Profiles
+### Profiles
 
-Youtube Instagram
+|  |  |
+| --- | --- |
+| Youtube | Instagram |
 
 ### Current initiatives (programs, projects, recent related certificates)
 
