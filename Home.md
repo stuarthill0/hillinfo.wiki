@@ -16,8 +16,8 @@ Highlights about SAP. I can host an open forum where you can get answers to your
 Service options
 ###
 | --- | --- | ---
-| - | #SAP S/4HANA | --- #SAP R/3 NetWeaver 
-| - | #Administration SAP Basis | --- #Release, Change Management
+|  | SAP S/4HANA | SAP R/3 NetWeaver 
+|  | Administration SAP Basis | Release, Change Management
 
 Offerings
 Configuration 
