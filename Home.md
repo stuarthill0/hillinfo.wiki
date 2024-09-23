@@ -23,6 +23,7 @@ From the SAP business, I can host an open forum where you can get answers to you
 Configuration 
 
 ### Crowd
+KMU in Switzerland
 
 ### Payments
 
