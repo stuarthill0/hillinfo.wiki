@@ -1,10 +1,15 @@
-Stuart Hill 
+STUART HILL 
+IT Consultant in Ticino. 
  
    Telephone: +41 79 461 12 75 | E-Mail: [stuart@hi-ll.info](mailto:stuart@hi-ll.info) 
    Nationality: CH, UK | Place of Origin: "Uster, CH" 
    LinkedIn URL https://www.linkedin.com/in/hillinfo/ 
  
-<h2>ABOUT ME</Header>
+<h2>Highlights</Header>
+
+From the business
+
+Service Options
  
 I am Senior Solution Architect (SA) with extensive technical and managerial experience in SAP, Cloud Solutions, and DevOps, and have formal Bachelor in Computing and informal certifications (e.g., Red Hat, SAP certifications in SAP Basis Technical and Integration, cloud such as Google Kubernetes, Azure and xAI. 
  
