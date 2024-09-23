@@ -77,13 +77,14 @@ project:
 version:
 
 ### Assumptions
-| No | ------------- |  
+| No | Assumption | 
+| ------------- | ------------- |
 | 1 | the required application systems for the Poc are provided by SAP. They cannot be used beyond the duration of the PoC |
 
 
 | Phase | Activity | Effort, min mix | Role | level | commments
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Setup | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Setup |  |  |  |  |  |
 | Analysis |  |  |  |  |  |
 
 > [!TIP]
