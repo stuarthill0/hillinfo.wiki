@@ -2,15 +2,37 @@
 <html>
 <body>
 <h1>Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content"></div>
+ 
+<h2>Highlights</Header>
 
-Here I will share insights about a topic around SAP and can host an open forum where you can get answers to your questions from a software solution architect -SAPInsider Author, -SAP Ask an Expert.
+From the business
+Highlights about SAP. I can host an open forum where you can get answers to your questions from a software solution architect -SAPInsider Author, -SAP Ask an Expert.
 
 <img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logo.jpeg" width="200">
 
 * [CV](https://github.com/stuarthill0/hillinfo/wiki/CV) 
 * [Video](http://www.youtube.com/watch?feature=player_embedded&v=SCN")
 
-### #SAP S/4HANA #SAP R/3, NetWeaver #Administration SAP Basis #Release, Change Management
+Service options
+###
+| --- | --- | ---
+| - | #SAP S/4HANA | --- #SAP R/3 NetWeaver 
+| - | #Administration SAP Basis | --- #Release, Change Management
+
+Offerings
+Configuration 
+
+Crowd
+
+Payments
+
+| --- | --- | ---
+| 1 | Credit cards | --- 
+
+
+Profiles
+
+Youtube Instagram
 
 ### Current initiatives (programs, projects, recent related certificates)
 
