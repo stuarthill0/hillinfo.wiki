@@ -5,7 +5,22 @@
  
 <h2>Highlights</Header>
 
-From the SAP business, I can host an open forum where you can get answers to your questions from a software solution architect -SAPInsider Author, -SAP Ask an Expert.
+From the SAP business, upcoming topics:
+13.05.2025 > Support Topics:
+
+Past topics:
+<header class="entry-header"><h2 class="entry-hint-parent">Google Cloud Security Summit</h2></header><div class="entry-content"><p>Google Cloud Security Summit</p></div><footer class="entry-footer"><span title="2024-05-13 00:00:00 +0000 UTC">May 13, 2024</span>&nbsp;·&nbsp;Stuart hill</footer><a class="entry-link" aria-label="post link to Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect" href="https://learning.sap.com/learning-journeys/becoming-an-sap-btp-solution-architect/defining-the-integration-strategy"></a></article>
+
+Stuart Hill posted this • 2mo2mo
+SAP Cloud Integration: How to call DocuSign from iFlow: Authentication, community.sap.com
+
+Stuart Hill posted this • 3mo3mo
+Automatically update SSL Certificates before they expire in SAP CPI, community.sap.com
+
+Stuart Hill posted this • 3mo3mo
+Using on-premise systems in your SAP Cloud Identity Services https://community.sap.com/t5/technology-blogs-by-sap/using-on-premise-systems-in-your-sap-cloud-identity-services-tenant/ba-p/13807183
+
+
 
 <img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logo.jpeg" width="200">
 
@@ -56,21 +71,6 @@ KMU in Switzerland
 > [!TIP]
 > Activity
 followers 425
-
-Upcoming topics:
-13.05.2025 > Support Topics:
-
-Past topics:
-<header class="entry-header"><h2 class="entry-hint-parent">Google Cloud Security Summit</h2></header><div class="entry-content"><p>Google Cloud Security Summit</p></div><footer class="entry-footer"><span title="2024-05-13 00:00:00 +0000 UTC">May 13, 2024</span>&nbsp;·&nbsp;Stuart hill</footer><a class="entry-link" aria-label="post link to Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect" href="https://learning.sap.com/learning-journeys/becoming-an-sap-btp-solution-architect/defining-the-integration-strategy"></a></article>
-
-Stuart Hill posted this • 2mo2mo
-SAP Cloud Integration: How to call DocuSign from iFlow: Authentication, community.sap.com
-
-Stuart Hill posted this • 3mo3mo
-Automatically update SSL Certificates before they expire in SAP CPI, community.sap.com
-
-Stuart Hill posted this • 3mo3mo
-Using on-premise systems in your SAP Cloud Identity Services https://community.sap.com/t5/technology-blogs-by-sap/using-on-premise-systems-in-your-sap-cloud-identity-services-tenant/ba-p/13807183
 
 
 > [!IMPORTANT]
