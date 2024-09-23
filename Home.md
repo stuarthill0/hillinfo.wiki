@@ -8,6 +8,11 @@
 From the SAP business, 
 
 Upcoming topics:
+ 
+<header class="entry-header"><h2 class="entry-hint-parent">Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect</h2></header><div class="entry-content"><p>Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect</p></div><footer class="entry-footer"><span title="2024-05-13 00:00:00 +0000 UTC">May 13, 2024</span>&nbsp;·&nbsp;Stuart hill</footer><a class="entry-link" aria-label="post link to Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect" href="https://learning.sap.com/learning-journeys/becoming-an-sap-btp-solution-architect/defining-the-integration-strategy"></a></article><article class="post-entry"><header class="entry-header"><h2 class="entry-hint-parent">SAP Security Administration and Security Core Concepts
+</h2></header><div class="entry-content"><p>SAP Security Administration and Security Core Concepts
+</p></div><footer class="entry-footer"><span title="2024-05-05 00:00:00 +0000 UTC">May 5, 2024</span>&nbsp;·&nbsp;Stuart hill</footer><a class="entry-link" aria-label="post link to Google Cloud Security Summit" href="https://github.com/stuarthill0/hillinfo/posts/Google Cloud Security Summit/"></a></article></main>
+
 
 Past topics:
 <header class="entry-header"><h2 class="entry-hint-parent">Google Cloud Security Summit</h2></header><div class="entry-content"><p>Google Cloud Security Summit</p></div><footer class="entry-footer"><span title="2024-05-13 00:00:00 +0000 UTC">May 13, 2024</span>&nbsp;·&nbsp;Stuart hill</footer><a class="entry-link" aria-label="post link to Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect" href="https://learning.sap.com/learning-journeys/becoming-an-sap-btp-solution-architect/defining-the-integration-strategy"></a></article>
@@ -64,10 +69,20 @@ KMU in Switzerland
 | Risk ID | Risk | Architectural Domain | Initial Risk, Effect Frequency Impact | Mitigation Strategy | Residual Risk, Effect Frequency Impact | 
 | ------------- | ------------- | ----------- | ---------------- | -------------- | --------------  |
 |  |  |  |  |  |  |  |
- 
-<header class="entry-header"><h2 class="entry-hint-parent">Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect</h2></header><div class="entry-content"><p>Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect</p></div><footer class="entry-footer"><span title="2024-05-13 00:00:00 +0000 UTC">May 13, 2024</span>&nbsp;·&nbsp;Stuart hill</footer><a class="entry-link" aria-label="post link to Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect" href="https://learning.sap.com/learning-journeys/becoming-an-sap-btp-solution-architect/defining-the-integration-strategy"></a></article><article class="post-entry"><header class="entry-header"><h2 class="entry-hint-parent">SAP Security Administration and Security Core Concepts
-</h2></header><div class="entry-content"><p>SAP Security Administration and Security Core Concepts
-</p></div><footer class="entry-footer"><span title="2024-05-05 00:00:00 +0000 UTC">May 5, 2024</span>&nbsp;·&nbsp;Stuart hill</footer><a class="entry-link" aria-label="post link to Google Cloud Security Summit" href="https://github.com/stuarthill0/hillinfo/posts/Google Cloud Security Summit/"></a></article></main>
+
+
+### Work breakdown structure
+customer: 
+project: 
+version:
+
+| Assumptions | no 1 | the required application systems for the Poc are provided by SAP. They cannot be used beyond the duration of the PoC 
+| ------------- | ------------- | ------------- |
+
+| Phase | Activity | Effort, min mix | Role | level | commments
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Setup | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Analysis |  |  |  |  |  |
 
 > [!TIP]
 > Activity
