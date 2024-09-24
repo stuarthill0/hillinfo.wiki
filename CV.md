@@ -1,5 +1,15 @@
-STUART HILL 
-IT Consultant in Ticino. 
+GDPR Data Protection Impact Assessment (DPIA) Transfer Impact Assessment (TIA) 
+
+### Personal data
+
+Employee ID
+Username
+Name of the employee STUART HILL
+Contact details
+Next of kin and contact information in HCM systems
+Employee salary data
+Customer data (names, contact details, bank connections, credit card details and the history thereof)
+Confidential documents, printing information and emails
  
    Telephone: +41 79 461 12 75 | E-Mail: [stuart@hi-ll.info](mailto:stuart@hi-ll.info) 
    Nationality: CH, UK | Place of Origin: "Uster, CH" 
