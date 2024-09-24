@@ -5,7 +5,22 @@
  
 <h2>Highlights</Header>
 
-This blog is part of our ALPS blog series, ”SAP Basis Technical and security information”. 
+This blog is part of our ALPS blog series, ”SAP’s operational Technical capabilities, SAP Basis, ensures the seamless functioning of SAP applications by various teams — including the platform, database, network, business, developers, key users and the cybersecurity teams.
+
+includes the following:
+
+Message servers
+Gateways
+Portals
+Internet communication manager (ICM)
+Remote function calls (RFCs)
+Security audit logs (SALs)
+Unified connectivity (UCON)
+Secure network communication (SNC – Encryption)
+Database audit trails
+Read access logging (RAL)
+Code reviews
+User interfaces (SAP Gui / Web Gui / NWBC / Fiori / Cockpit / HANA Studio / Secure Client). 
 
 In Summary, 
 
