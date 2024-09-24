@@ -5,16 +5,30 @@
  
 <h2>Highlights</Header>
 
-This blog is part of our ALPS blog series, ”SAP business, S/4HANA projects”. 
+This blog is part of our ALPS blog series, ”SAP Basis Technical and security information”. 
 
-In Summary, the main benefits of effective SAP.
-Here are the main benefits of implementing SAP:
+In Summary, 
 
-**Enhanced security:**.
-**Regulatory compliance:** 
-**Streamlined operations**
-**An improved user experience**
-**Cost savings** 
+Key benefits.
+
+**1**
+**2** 
+**3**
+
+Key features
+**1**
+**2**
+**3** 
+
+Pricing
+
+Features:
+
+Metric:
+
+What's included (tenant details):
+Contract duration:
+Payment method:
 
 Explore other blog posts from this series here:
 Part 1 - [Setting the scene]
