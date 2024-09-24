@@ -5,11 +5,20 @@
  
 <h2>Highlights</Header>
 
-This blog is part of our ALPS blog series, ”SAP business, S/4HANA projects”. Explore other blog posts from this series here:
-Part 1 - [Setting the scene]
-____
+This blog is part of our ALPS blog series, ”SAP business, S/4HANA projects”. 
 
-Part 2 Upcoming topics:
+In Summary, the main benefits of effective SAP.
+Here are the main benefits of implementing SAP:
+
+**Enhanced security:**.
+**Regulatory compliance:** 
+**Streamlined operations**
+**An improved user experience**
+**Cost savings** 
+
+Explore other blog posts from this series here:
+Part 1 - [Setting the scene]
+Part 2 Upcoming topics
  
 <header class="entry-header"><h2 class="entry-hint-parent">Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect</h2></header><div class="entry-content"><p>Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect</p></div><footer class="entry-footer"><span title="2024-05-13 00:00:00 +0000 UTC">May 13, 2024</span>&nbsp;·&nbsp;Stuart hill</footer><a class="entry-link" aria-label="post link to Achievement Certificate by SAP Learning Journeys/ Becoming an SAP BTP Solution Architect" href="https://learning.sap.com/learning-journeys/becoming-an-sap-btp-solution-architect/defining-the-integration-strategy"></a></article><article class="post-entry"><header class="entry-header"><h2 class="entry-hint-parent">SAP Security Administration and Security Core Concepts
 </h2></header><div class="entry-content"><p>SAP Security Administration and Security Core Concepts
