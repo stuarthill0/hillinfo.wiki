@@ -133,7 +133,7 @@ version:
 | Analysis |  |  |  |  |  |
 
 
-<img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/1698056234005-2.jpeg" width="200">
+![](https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/1698056234005-2.jpeg)
 
 > [!TIP]
 > Activity
