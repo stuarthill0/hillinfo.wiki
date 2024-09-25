@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html>
 <body>
-<h1>Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content"></div>
+#Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content">
  
-<h2>WHAT?</Header>
+## WHAT?
 This blog is part of a blog series, SAP’s operational Technical capabilities and module-based automation in the cloud​.
 
-WHY?
+## WHY?
 To easily build highly maintainable SAP Basis.
 To collaborate on the seamless functioning of SAP applications by various teams across geos — including the platform, database, network, business, developers, key users and the cybersecurity teams.
 To connect cases into end-to-end flows.
