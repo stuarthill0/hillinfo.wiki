@@ -3,9 +3,14 @@
 <body>
 <h1>Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content"></div>
  
-<h2>Highlights</Header>
+<h2>WHAT?</Header>
+This blog is part of a blog series, SAP’s operational Technical capabilities and module-based automation in the cloud​.
 
-This blog is part of our ALPS blog series, ”SAP’s operational Technical capabilities, SAP Basis, ensures the seamless functioning of SAP applications by various teams — including the platform, database, network, business, developers, key users and the cybersecurity teams.
+WHY?
+To easily build highly maintainable SAP Basis.
+To collaborate on the seamless functioning of SAP applications by various teams across geos — including the platform, database, network, business, developers, key users and the cybersecurity teams.
+To connect cases into end-to-end flows.
+To efficiently scale execution on demand.
 
 includes the following:
 
