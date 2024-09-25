@@ -14,6 +14,16 @@ To efficiently scale execution on demand.
 
 includes the following:
 
+3200 persontagen betrieb
+2800 support
+2600 change management
+
+Los 1: Personalwirtschaft SUCCESSFACTORS, hcm) 2000 pt über 5 jahre
+Los 2: Erp finance, controlling, 4500 pt
+Los 3: data analytics und reporting; 400 pt
+Los 4: innovation mit sap-bezug; 1800 pt
+  
+
 Message servers
 Gateways
 Portals
