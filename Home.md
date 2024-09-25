@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <body>
-#Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content">
+Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content">
  
 ## WHAT?
 This blog is part of a blog series, SAP’s operational Technical capabilities and module-based automation in the cloud​.
