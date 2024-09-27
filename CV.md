@@ -40,7 +40,7 @@ I have diverse Project Experience, including since 2015 leading teams and handli
 Dec 2022 - Present
 Product Owner SAP @ Insurance
 
-SAP Conversion Consulting service project (NZDT) for IT Operations exec Board using TOM CH to lift and shift their back end Oracle SAP systems LoB FIN FSC & HCM (3307222,3091160 ESS/HCM-PY S/4HANA OP 'H4S4', SFSF/OE Time, Ariba/Sourcing) to SAP cloud infrastructure on GCP (Reuse HyperscaleMove) within Agile cloud infrastructure storage (Warm, Cold)).
+SAP Conversion Consulting service project (NZDT) for IT Operations exec Board using TOM CH to lift and shift their back end Oracle SAP systems LoB FIN FSC & HCM (3307222,3091160 HRIS SAP_SUCCESSFACTORS_EMPLOYEE_CENTRAL (›PAYROLL, › TIME_TRACKING) ESS/HCM-PY S/4HANA OP 'H4S4', Ariba/Sourcing) to SAP cloud infrastructure on GCP (Reuse HyperscaleMove) within Agile cloud infrastructure storage (Warm, Cold)).
 -planning & preparation (optional ATACA ASU, Readiness to SIchecks (vendor integration Creditor Debitor) sitoolset on Custom Code Check (Analysis on ECC & Adaptation, DTV exp, SUM archive data, move execution paths)
 -realise phase collaboratively using SAP MSSP/CSP/VAR PMC SOC (1434284) for Technical conversion (Maintenance planner archives on component, SUM, SI checks, Migration-Update-Conversion) (FIN & MM-ML data conversion), inhouse CI/CD Team (CF/Java+), and Testing teams.
 -Appoint hostingMove (AM) SC w/shared EiPaas SAP PO/solman (Release Management, Change Management and Support).
@@ -67,6 +67,7 @@ VMWare tuning and configuration (R3load server)  (IBM pSeries, Solaris SPARC, HP
 
 Data Migration Landing Page
 https://help.sap.com/docs/SAP_S4HANA_CLOUD/d5699934e7004d048c4801b552f3b013/f32db0c240484241abc53a876253e118.html?locale=en-US
+
   
 <h2>CAREER PATH</Header>  
  
