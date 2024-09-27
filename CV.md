@@ -45,7 +45,7 @@ SAP Conversion Consulting service project (NZDT) for IT Operations exec Board us
 -realise phase collaboratively using SAP MSSP/CSP/VAR PMC SOC (1434284) for Technical conversion (Maintenance planner archives on component, SUM, SI checks, Migration-Update-Conversion) (FIN & MM-ML data conversion), inhouse CI/CD Team (CF/Java+), and Testing teams.
 -Appoint hostingMove (AM) SC w/shared EiPaas SAP PO/solman (Release Management, Change Management and Support).
 
-Other Implement SAP Data Hub Snowflake to BigQuery (ETL or Kafka streaming), Security SSO & SCC Configuration #Azure #GCP  #Ariba #SFSF #Atlassian Xray Kira.
+Other Implement SAP #Migration Cockpit (transition path:New), SAP Data Hub Snowflake to BigQuery (ETL or Kafka streaming), Security SSO & SCC Configuration #Azure #GCP  #Ariba #SFSF #Atlassian Xray Kira.
 #ansible- #cognigy 
 
 BAU activities:
