@@ -64,6 +64,9 @@ SAP
 • OS: AIX, HPUX, Solaris or Linux and DB2 or Oracle (target)Windows, Suse 12.3, Redhat 7.x or Oracle Linux 7.x 
 DBMS: Oracle 11g, IBM Db2 v10 (Informix, IBM MQ) (target DB) SQL Server or Oracle 12.2
 VMWare tuning and configuration (R3load server)  (IBM pSeries, Solaris SPARC, HP Superdome) Intel, IBM z/OS.
+
+Data Migration Landing Page
+https://help.sap.com/docs/SAP_S4HANA_CLOUD/d5699934e7004d048c4801b552f3b013/f32db0c240484241abc53a876253e118.html?locale=en-US
   
 <h2>CAREER PATH</Header>  
  
