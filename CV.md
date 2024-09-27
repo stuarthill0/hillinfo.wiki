@@ -1,4 +1,5 @@
 GDPR Data Protection Impact Assessment (DPIA) Transfer Impact Assessment (TIA) 
+https://medium.com/@PrivacyEssentialInsights/privacy-by-design-ropa-pia-and-dpia-in-the-gdpr-landscape-2f967b996e78
 
 ### Personal data
 
