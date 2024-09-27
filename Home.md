@@ -185,6 +185,7 @@ https://support.microsoft.com/de-de/office/spezifikationen-und-beschränkungen-i
 /Identity Authentication service documentation
 SAP IAS Product Documentation 
 SAP IPS Product Documentation
+https://blog.pentesteracademy.com/cracking-password-of-a-protected-pdf-file-using-hashcat-and-john-the-ripper-1b50074eeabd
 
 /Enable Now
 https://enable-now.sap.com/ic/pub/ext/index.html?show=slide!SL_68C3EB1C2C7F3680
