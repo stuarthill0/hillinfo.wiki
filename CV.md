@@ -15,7 +15,7 @@ Confidential documents, printing information and emails
    Nationality: CH, UK | Place of Origin: "Uster, CH" 
    LinkedIn URL https://www.linkedin.com/in/hillinfo/ 
  
-<h2>Highlights</Header>
+<h2>Skill Profile Highlights</Header>
 
 From the business
 
