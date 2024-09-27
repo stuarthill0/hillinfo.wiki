@@ -24,6 +24,8 @@ Service Options
  
 I am Senior Solution Architect (SA) with extensive technical and managerial experience in SAP, Cloud Solutions, and DevOps, and have formal Bachelor in Computing and informal certifications (e.g., Red Hat, SAP certifications in SAP Basis Technical and Integration, cloud such as Google Kubernetes, Azure and xAI. 
  
+SOC ITAC (ITGC, 3rd Party/SOC/Contract)
+https://www.sap.com/about/trust-center/certification-compliance.html#soc
  
 <h2>KEY ACHIEVEMENTS</Header>
  
