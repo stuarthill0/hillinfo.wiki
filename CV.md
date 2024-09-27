@@ -58,6 +58,12 @@ Aug 2014 - Dec 2022
 Primary Carer
 providing on-call support and ensure system availability for older „infrastructure“ manage OS, SAN database.
 
+SAP
+• Chapter lead AGS Platform NetWeaver Unix/Global Production Escalation Lead Unix & Linux Lab Level 3
+• Technical Skill : SAP NetWeaver Administration and DBA
+• OS: AIX, HPUX, Solaris or Linux and DB2 or Oracle (target)Windows, Suse 12.3, Redhat 7.x or Oracle Linux 7.x 
+DBMS: Oracle 11g, IBM Db2 v10 (Informix, IBM MQ) (target DB) SQL Server or Oracle 12.2
+VMWare tuning and configuration (R3load server)  (IBM pSeries, Solaris SPARC, HP Superdome) Intel, IBM z/OS.
   
 <h2>CAREER PATH</Header>  
  
