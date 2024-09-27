@@ -27,6 +27,37 @@ I am Senior Solution Architect (SA) with extensive technical and managerial expe
 <h2>KEY ACHIEVEMENTS</Header>
  
 I have diverse Project Experience, including leading teams and handling complex Global projects in Switzerland, Germany, and the UK. 
+
+
+GENERAL TAKEAWAYS
+
+Hi, 
+I am an Architecture Lead in the Technology CTO team for the Middle/Backoffice with extensive technical and managerial experience in SAP, Cloud Solutions, and DevOps, working in Insurance for various user groups (Finance and Controlling) and the data value chain (integration) focusing on operations oversight of up-/downstream business systems (e.g., SAP S/4HANA based and equivalent FS- FICA), and Cloud-LoBs (FI), AI* eg. J62 -AA).
+I have formal Bachelor in Computing and sap certifications (e.g., SAP certifications in SAP Basis Technical and Integration, cloud such as Google Kubernetes, Azure.)
+
+I have diverse Project Experience, including since 2015 leading teams and handling SAP S4 Hana Enterprise Implementation Projects in Switzerland and various global Instance Strategies incl. VLDB eg. #CPG (Nestle, Cocacola) #Services (PwC & Accenture) #Government (Kela) @ Siemens, #Tech Engineering / Development @SAP AGS Platform (SAP Walldorf Linux Labs, Compact, Microsoft, Intel etc.), MakeFactory Author SAPInsider & meet-the-expert (MTE) AskExpert @Swisscom S/4HANA BW & IS-H #Healthcare #Telecoms, #Utilities #Manufacturing.
+
+Dec 2022 - Present
+Product Owner SAP @ Insurance
+
+SAP Conversion Consulting service project (NZDT) for IT Operations exec Board using TOM CH to lift and shift their back end Oracle SAP systems LoB FIN FSC & HCM (3307222,3091160 ESS/HCM-PY S/4HANA OP 'H4S4', SFSF/OE Time, Ariba/Sourcing) to SAP cloud infrastructure on GCP (Reuse HyperscaleMove) within Agile cloud infrastructure storage (Warm, Cold)).
+-planning & preparation (optional ATACA ASU, Readiness to SIchecks (vendor integration Creditor Debitor) sitoolset on Custom Code Check (Analysis on ECC & Adaptation, DTV exp, SUM archive data, move execution paths)
+-realise phase collaboratively using SAP MSSP/CSP/VAR PMC SOC (1434284) for Technical conversion (Maintenance planner archives on component, SUM, SI checks, Migration-Update-Conversion) (FIN & MM-ML data conversion), inhouse CI/CD Team (CF/Java+), and Testing teams.
+-Appoint hostingMove (AM) SC w/shared EiPaas SAP PO/solman (Release Management, Change Management and Support).
+
+Other Implement SAP Data Hub Snowflake to BigQuery (ETL or Kafka streaming), Security SSO & SCC Configuration #Azure #GCP  #Ariba #SFSF #Atlassian Xray Kira.
+#ansible- #cognigy 
+
+BAU activities:
+- (Configuration and deployment of modules, Maintenance-, Change-, Release&Upgrade- and Testing (ALM)) and Security (IAM Monitoring, Provisioning, Auditing, Governance) 
+- Addon #SAP FS asem Debt Collection Management (emineo AG asem AVSM Exchange (Frontend Web-/JEE- Tomcat, Vaadin)) #SAPAriba /B2G: SEDEX cf. SchKG (Swiss Debt Enforcement and Bankruptcy Law),  KVG (Swiss Federal Law on Health Insurance), VVG (Swiss Insurance Contract Law), UVG (Swiss Federal Law on Accident Insurance) or OR (Swiss Code of Obligations))).
+
+*#Reengineering SDT selective data transition as part of BTC(mapping), SAP EA (eg. LeanIX EAM, Signavio PE, CALM, PMG, API Hub
+
+Aug 2014 - Dec 2022
+Primary Carer
+providing on-call support and ensure system availability for older „infrastructure“ manage OS, SAN database.
+
   
 <h2>CAREER PATH</Header>  
  
