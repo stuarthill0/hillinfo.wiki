@@ -5,6 +5,8 @@ Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/i
  
 ## WHAT?
 This blog is part of a blog series, SAP’s operational Technical capabilities and module-based automation in the cloud​.
+Updated on September 13, 2024
+[ERP](https://github.com/stuarthill0/hillinfo/wiki/Home/_edit)/topics/erp)
 
 ## WHY?
 To easily build highly maintainable SAP Basis.
@@ -86,6 +88,7 @@ Using on-premise systems in your SAP Cloud Identity Services https://community.s
 <img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logo.jpeg" width="200">
 
 * [CV](https://github.com/stuarthill0/hillinfo/wiki/CV) 
+[Open the PDF version] (https://github.com/stuarthill0/hillinfo/wiki/CV/documents/2024/08/c036c62e-d17e-0010-bca6-c68f7e60039b.html)
 * [Video](http://www.youtube.com/watch?feature=player_embedded&v=SCN")
 
 ### Service options
