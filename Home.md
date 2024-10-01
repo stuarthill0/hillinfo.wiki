@@ -172,6 +172,7 @@ https://me.sap.com/processnavigator/
 - <span><a href="stuarthill0/azure-quickstart-templates (L2)">azure-quickstart-templates (L2)</a></span>
 - <span><a href="stuarthill0/btp-genai-starter-kit (L2)">btp-genai-starter-kit (L2)</a></span>
 
+SAP Certified Solutions directory https://www.sap.com/dmc/exp/2013_09_adpd/enEN/#/solutions
 
 /ISBN
 -Buying & invoicing
