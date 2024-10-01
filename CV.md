@@ -88,6 +88,12 @@ From the preparatory phase with the SAP Readiness Check, DDA, Smart Code (ABAP a
 Resource management, negotiation of onboarding management and offboarding of in-house partners, SAP vendor OP hosting (Swisscom/Emineo) & Business Consulting Nearshoring (AllforOne, Emineo, Valtech, IPT (cloud), N47), Fit-to-Standard workshops, project status meetings, transition planning, integrated testing phases and plan creation. 
 Provide an escalation point for the development team to ensure timely resolution of issues and obstacles. 
 Responsible for the integration scope as Product Owner for S/4 HANA, Ariba & SuccessFactors, umantis, etc., including planning, status reporting, and project cost tracking. FI Interfaces 1.1. BatchInput Syrius (csv, txt), Pictet Securities Partner, Accounting, HR Direct, asem-syrius (export/import), avsm loss certificate recovery. sedex (debtor). Using ariba/api, btp.cloud.sap. E IAS SSO Ariba (SP Initiato Azure). 
+
+https://partnerfinder.sap.com/profile/0000381254 HR Campus
+https://partnerfinder.sap.com/profile/0002034918 Entago
+https://performancemanager.successfactors.eu/login
+https://www.signavio.com/products/process-insights/
+https://support.sap.com/en/offerings-programs/enterprise-support/enterprise-support-academy/sap-s4-hana.html?anchorId=section
  
 09.2014 – 11.2022	Collis group (Founder) - Zürich 
 IT consultancy, 30% 
