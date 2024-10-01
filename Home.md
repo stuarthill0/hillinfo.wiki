@@ -8,6 +8,10 @@ This blog is part of a blog series, SAP’s operational Technical capabilities a
 Updated on September 13, 2024
 [ERP](https://github.com/stuarthill0/hillinfo/wiki/Home/_edit)/topics/erp)
 
+new finance highlights
+In finance, SAP has supported parallel accounting for some time, initially using parallel accounts and later parallel ledgers. However, these solutions had some shortcomings, since currencies and ledgers were not consistently supported across the material ledger and controlling and asset accounting functions. Now a new system for [universal parallel accounting](https://community.sap.com/t5/enterprise-resource-planning-blogs-by-sap/universal-parallel-accounting-in-sap-s-4hana/ba-p/13551060) (UPA) provides a harmonized architecture for ledgers and currencies, offering a foundation for calculating and posting values per ledger and currency along end-to-end processes. UPA is also the baseline for future innovations in finance, such as value chain analysis and transactional carbon accounting.
+Additionally, we’ve continued to enhance the integration with [SAP S/4HANA Cloud for group reporting](https://pages.community.sap.com/topics/s4hana-group-reporting), the [SAP Advanced Financial Closing Solution,](https://pages.community.sap.com/topics/advanced-financial-closing) and SAP Analytics Cloud to accelerate digital transformation in finance.
+
 ## WHY?
 To easily build highly maintainable SAP Basis.
 To collaborate on the seamless functioning of SAP applications by various teams across geos — including the platform, database, network, business, developers, key users and the cybersecurity teams.
