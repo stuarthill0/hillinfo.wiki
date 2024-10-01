@@ -53,7 +53,7 @@ Other Implement SAP #Migration Cockpit/SAP S/4HANA migration object modeler (Pub
 
 BAU activities:
 - (Configuration and deployment of modules, Maintenance-, Change-, Release&Upgrade- and Testing (ALM)) and Security (IAM Monitoring, Provisioning, Auditing, Governance) 
-- Addon #SAP FS asem Debt Collection Management (emineo AG asem AVSM Exchange (Frontend Web-/JEE- Tomcat, Vaadin)) #SAPAriba /B2G: SEDEX cf. SchKG (Swiss Debt Enforcement and Bankruptcy Law),  KVG (Swiss Federal Law on Health Insurance), VVG (Swiss Insurance Contract Law), UVG (Swiss Federal Law on Accident Insurance) or OR (Swiss Code of Obligations))).
+- Partner add-on, ICC #SAP FS asem Debt Collection Management (emineo AG asem AVSM Exchange (Frontend Web-/JEE- Tomcat, Vaadin)) #SAPAriba /B2G: SEDEX cf. SchKG (Swiss Debt Enforcement and Bankruptcy Law),  KVG (Swiss Federal Law on Health Insurance), VVG (Swiss Insurance Contract Law), UVG (Swiss Federal Law on Accident Insurance) or OR (Swiss Code of Obligations))).
 
 *#Reengineering SDT selective data transition as part of BTC(mapping), SAP EA (eg. LeanIX EAM, Signavio PE, CALM, PMG, API Hub
 
