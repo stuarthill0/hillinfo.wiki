@@ -164,8 +164,9 @@ followers 425
 > Link List.
 
 BASIS
-Client maintenance (legacy tools) - transactions SCCL, SCC7, SCC8, SCC9
-Client maintenance (new tools) - transactions SCCLN, SCC7N, SCC8N, SCC9N
+
+Client maintenance (legacy tools deprecated >= 758) - transactions SCCL, SCC7, SCC8, SCC9
+Client maintenance (new tools SAP versions >= 754) - transactions SCCLN, SCC7N, SCC8N, SCC9N
 
 /AI
 - google speech service https://cloud.google.com/text-to-speech/docs/apis (eg.https://nextup.com/ivona/)
