@@ -163,6 +163,10 @@ followers 425
 > [!IMPORTANT]
 > Link List.
 
+BASIS
+Client maintenance (legacy tools) - transactions SCCL, SCC7, SCC8, SCC9
+Client maintenance (new tools) - transactions SCCLN, SCC7N, SCC8N, SCC9N
+
 /AI
 - google speech service https://cloud.google.com/text-to-speech/docs/apis (eg.https://nextup.com/ivona/)
 - microsoft speech service azure https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview
