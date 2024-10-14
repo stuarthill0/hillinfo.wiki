@@ -2,9 +2,13 @@
 <html>
 <body>
 Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content">
+
+<img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/pc.jpeg" width="200">
+
+
  
 ## WHAT?
-This blog is part of a blog series, SAP’s operational Technical capabilities and module-based automation in the cloud​.
+This blog is part of a blog series, SAP’s operational Technical capabilities and module-based automation in the cloud​ and SAP xAI without privacy concerns.
 Updated on September 13, 2024
 [ERP](https://github.com/stuarthill0/hillinfo/wiki/Home/_edit)/topics/erp)
 
