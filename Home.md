@@ -3,7 +3,7 @@
 <body>
 Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content">
 
-<img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/pc.jpeg" width="200">
+<img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/Screenshot%202024-10-14%20at%2011.22.57.png" width="200">
 
 
  
