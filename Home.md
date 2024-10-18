@@ -3,7 +3,7 @@
 <body>
 <div style="text-align: center;">
 <div align="center">
-Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif">
+<h1>Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1>
 
 
 |          |   
