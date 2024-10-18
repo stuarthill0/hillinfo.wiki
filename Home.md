@@ -5,7 +5,7 @@
 <div align="center">
 <h1>Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1>
 
-:-:| test
+:-: test
 |          |   
 |----------------|
 | <span style="color:black">........................</span><img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logobw.jpeg" width="200">........................ | 
