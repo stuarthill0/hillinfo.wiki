@@ -1,28 +1,7 @@
 <!DOCTYPE html>
 <html>
 <body>
-<head></head>
-Dear Stuart, xx xxxx. xx. Sincerely, Stuart | Dear Stuart, | xx | xx | xx. | xx. | Sincerely, | Stuart
--- | -- | -- | -- | -- | -- | -- | --
-Dear Stuart,
-xx
-xx
-xx.
-xx.
-Sincerely,
-Stuart
-Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved. | Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved. |   | Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved.
-Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved. |   | Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved.
- 
-Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved.
-
-Dear Stuart, 
-xx 
-xx
-xx. 
-xx. 
-Sincerely, 
-Stuart 
+<h1 style="text-align: center;">Welcome</h1>
 [Services ](https://hi-ll.info/#!&page=services)| [Support ](https://hi-ll.info/en-gb)| [Privacy Policy ](https://hi-ll.info/ch/privacy)
 Copyright © 2024 Collis group. All rights reserved.
 
