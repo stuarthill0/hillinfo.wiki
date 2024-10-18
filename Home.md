@@ -1,14 +1,9 @@
 <!DOCTYPE html>
 <html>
 <body>
-<h1 style="text-align: center;">Welcome</h1>
-Hello 
-<div style="text-align: center;">
-<img src=https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif">
-</h1>
-</header>
 <div style="text-align: center;">
 <div align="center">
+Hello <img src=https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif">
 
 |          |   
 |--------------|
