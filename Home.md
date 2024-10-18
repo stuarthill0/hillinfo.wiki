@@ -9,8 +9,7 @@
 |          |   
 |:-------------:|
 | <img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logobw.jpeg" width="200"> | 
-[CV](https://github.com/stuarthill0/hillinfo/wiki/CV) [Open the PDF version](https://github.com/stuarthill0/hillinfo/wiki/CV/documents/2024/08/c036c62e-d17e-0010-bca6-c68f7e60039b.html)
- [Video](http://www.youtube.com/watch?feature=player_embedded&v=SCN")
+[CV](https://github.com/stuarthill0/hillinfo/wiki/CV) [PDF](https://github.com/stuarthill0/hillinfo/wiki/CV/documents/2024/08/c036c62e-d17e-0010-bca6-c68f7e60039b.html) [Video](http://www.youtube.com/watch?feature=player_embedded&v=SCN")
 | [Services](https://hi-ll.info/#!&page=services) [Support](https://hi-ll.info/en-gb) [Privacy Policy](https://hi-ll.info/ch/privacy) |
 | Copyright © 2024 Collis group. All rights reserved. | 
 </div>
