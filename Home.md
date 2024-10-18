@@ -4,7 +4,7 @@
 <div style="text-align: center;">
 <div align="center">
 Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif">
-<img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/Screenshot%202024-10-14%20at%2011.22.57.png" width="200">
+
 |          |   
 |--------------|
 | [Services](https://hi-ll.info/#!&page=services) [Support](https://hi-ll.info/en-gb) [Privacy Policy](https://hi-ll.info/ch/privacy) | 
