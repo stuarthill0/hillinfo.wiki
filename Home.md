@@ -5,9 +5,8 @@
 <div align="center">
 <h1>Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1>
 
-:-: test
 |          |   
-|----------------|
+|:-------------:|
 | <span style="color:black">........................</span><img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/logobw.jpeg" width="200">........................ | 
 | ....................[Services](https://hi-ll.info/#!&page=services) [Support](https://hi-ll.info/en-gb) [Privacy Policy](https://hi-ll.info/ch/privacy) ....................|
 | Copyright © 2024 Collis group. All rights reserved. | 
