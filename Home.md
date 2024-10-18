@@ -2,14 +2,15 @@
 <html>
 <body>
 <h1 style="text-align: center;">Welcome</h1>
+Hello 
+<div style="text-align: center;">
+![alt text](https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content "Our logo")
+</div>
+
 [Services ](https://hi-ll.info/#!&page=services)| [Support ](https://hi-ll.info/en-gb)| [Privacy Policy ](https://hi-ll.info/ch/privacy)
 Copyright © 2024 Collis group. All rights reserved.
 
-Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content">
-
 <img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/Screenshot%202024-10-14%20at%2011.22.57.png" width="200">
-
-
  
 ## WHAT?
 This blog is part of a blog series, SAP’s operational Technical capabilities and module-based automation in the cloud​ and SAP xAI without privacy concerns.
