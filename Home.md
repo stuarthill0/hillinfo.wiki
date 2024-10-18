@@ -10,12 +10,12 @@ Hello
 <div style="text-align: center;">
 <div align="center">
 
-|          |   |
-|--------------|------------- |
-| [Services](https://hi-ll.info/#!&page=services) | |
-| [Support](https://hi-ll.info/en-gb) | |
-| [Privacy Policy](https://hi-ll.info/ch/privacy) | | 
-| Copyright © 2024 Collis group. All rights reserved. | | 
+|          |   
+|--------------|
+| [Services](https://hi-ll.info/#!&page=services) | 
+| [Support](https://hi-ll.info/en-gb) | 
+| [Privacy Policy](https://hi-ll.info/ch/privacy) | 
+| Copyright © 2024 Collis group. All rights reserved. | 
 </div>
 
 <img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/Screenshot%202024-10-14%20at%2011.22.57.png" width="200">
