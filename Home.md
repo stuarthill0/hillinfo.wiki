@@ -13,6 +13,8 @@ Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/i
 | Copyright © 2024 Collis group. All rights reserved. | 
 </div>
 
+| [CV](https://github.com/stuarthill0/hillinfo/wiki/CV) [Open the PDF version(https://github.com/stuarthill0/hillinfo/wiki/CV/documents/2024/08/c036c62e-d17e-0010-bca6-c68f7e60039b.html)| 
+| [Video](http://www.youtube.com/watch?feature=player_embedded&v=SCN")
 
  
 ## WHAT?
