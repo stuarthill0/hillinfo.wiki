@@ -12,9 +12,9 @@ Hello
 
 |          |   |
 |--------------|------------- |
-| Services (https://hi-ll.info/#!&page=services) | |
-| Support ](https://hi-ll.info/en-gb) | |
-| [Privacy Policy ](https://hi-ll.info/ch/privacy) | | 
+| [Services](https://hi-ll.info/#!&page=services) | |
+| [Support](https://hi-ll.info/en-gb) | |
+| [Privacy Policy](https://hi-ll.info/ch/privacy) | | 
 | Copyright © 2024 Collis group. All rights reserved. | | 
 </div>
 
