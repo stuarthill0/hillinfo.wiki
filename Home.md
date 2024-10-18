@@ -1,6 +1,31 @@
 <!DOCTYPE html>
 <html>
 <body>
+<head></head>
+Dear Stuart, xx xxxx. xx. Sincerely, Stuart | Dear Stuart, | xx | xx | xx. | xx. | Sincerely, | Stuart
+-- | -- | -- | -- | -- | -- | -- | --
+Dear Stuart,
+xx
+xx
+xx.
+xx.
+Sincerely,
+Stuart
+Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved. | Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved. |   | Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved.
+Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved. |   | Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved.
+ 
+Services \| Support \| Privacy Policy Copyright © 2024 Collis group. All rights reserved.
+
+Dear Stuart, 
+xx 
+xx
+xx. 
+xx. 
+Sincerely, 
+Stuart 
+[Services ](https://hi-ll.info/#!&page=services)| [Support ](https://hi-ll.info/en-gb)| [Privacy Policy ](https://hi-ll.info/ch/privacy)
+Copyright © 2024 Collis group. All rights reserved.
+
 Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h1></header><div class="entry-content">
 
 <img src="https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/Screenshot%202024-10-14%20at%2011.22.57.png" width="200">
