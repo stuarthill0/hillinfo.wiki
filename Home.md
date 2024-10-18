@@ -4,9 +4,8 @@
 <div style="text-align: center;">
 <div align="center">
 <h2>Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h2>
-<h2 id="1-this-is-my-header1"> Here is a Link [CV](https://github.com/stuarthill0/hillinfo/wiki/CV)</h2>
-<h2 id="1-this-is-my-header2"> [Open the PDF version](https://github.com/stuarthill0/hillinfo/wiki/CV/documents/2024/08/c036c62e-d17e-0010-bca6-c68f7e60039b.html)</h2>
-<h2 id="1-this-is-my-header3"> [Video](http://www.youtube.com/watch?feature=player_embedded&v=SCN")</h2>
+Here is a Link [CV](https://github.com/stuarthill0/hillinfo/wiki/CV) [Open the PDF version](https://github.com/stuarthill0/hillinfo/wiki/CV/documents/2024/08/c036c62e-d17e-0010-bca6-c68f7e60039b.html)
+ [Video](http://www.youtube.com/watch?feature=player_embedded&v=SCN")
 
 |          |   
 |:-------------:|
