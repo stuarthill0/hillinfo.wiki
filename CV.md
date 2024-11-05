@@ -48,6 +48,8 @@ SAP Conversion Consulting service project (NZDT) for IT Operations exec Board us
 -realise phase collaboratively using SAP MSSP/CSP/VAR PMC SOC (1434284) for Technical conversion (Maintenance planner archives on component, SUM, SI checks, Migration-Update-Conversion) (FIN & MM-ML data conversion), inhouse CI/CD Team (CF/Java+), and Testing teams.
 -Appoint hostingMove (AM) SC w/shared EiPaas SAP PO/solman (Release Management, Change Management and Support).
 
+I serve platform backoffice (Finance, HR, Legal, Compliance, Risk und Technology) and the data value chain (Integration) advising aspects of the SAP S/4HANA focusing on oversight of up-/downstream business systems (front-end/backend, APIs, openconnectors, operations INFRA_1.x). 
+
 Other Implement SAP #Migration Cockpit/SAP S/4HANA migration object modeler (Public), SAP Data Hub Snowflake to BigQuery (ETL or Kafka streaming), Security SSO & SCC Configuration #Azure #GCP  #Ariba #SFSF #Atlassian Xray Kira.
 #ansible- #cognigy 
 
@@ -62,6 +64,8 @@ Primary Carer
 providing on-call support and ensure system availability for older „infrastructure“ manage OS, SAN database.
 
 SAP
+I served Telecommunications (IST) and Healthcare (ISH) @Swisscom including since 2015 leading teams and handling SAP S/4HANA architecture in Switzerland handling conversion of legacy NetWeaver ABAP (Open) towards PaaS ABAP Platform ((RAP Native CDS/SQL)) of SAP BTP micro services, in multi-cloud environment and Java with the Cloud Application Programming (CAP) model or XSA on-premise. Prior experience of various global instance strategies, incl. VLDB eg. SAP for Retail #CPG (Nestle, Cocacola) #Services (PwC & Accenture) SAP for Public Sector (IS PSCD) #Government (Kela) @ Siemens, SAP for Discrete Industries and Mill Products (IS DIMP) SAP for Oil & Gas (IS Oil & Gas) (Statoil), (ISU) #Utilities (Vattenfall).
+
 • Chapter lead AGS Platform NetWeaver Unix/Global Production Escalation Lead Unix & Linux Lab Level 3
 • Technical Skill : SAP NetWeaver Administration and DBA
 • OS: AIX, HPUX, Solaris or Linux and DB2 or Oracle (target)Windows, Suse 12.3, Redhat 7.x or Oracle Linux 7.x 
