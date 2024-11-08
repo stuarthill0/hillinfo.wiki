@@ -33,7 +33,7 @@ Client Organisational Model: Distributed
 (Continued Previous Roles)
 | Role Title                                      | Quarter Posted | Status   | Application Link | Years of Experience | Keywords                                      |
 |-------------------------------------------------|----------------|----------|------------------|---------------------------|------------------------------------------------|
-| Program Manager III, SAP S/4HANA     | 2024Q4        | Active   |                  | 5                         | Energy, SAP R/3 NetWeaver, Customer Support, Administration SAP Basis, Release Management, Change Management   |
+| Technical Solution Architect, SAP S/4HANA & R/3 NetWeaver     | 2014Q4        | Inactive   |                  | 5                         | Energy, Customer Support, Administration SAP Basis, Release Management, Change Management   |
 
 
 C_CPI_2404
