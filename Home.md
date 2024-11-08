@@ -39,6 +39,18 @@ SAP Certified Associate - Integration Developer
 CAP, xAI
 Gemini Advanced, 
 
+or
+
+Partnerships Sponsor YouTube video or LinkedIn post
+[#](https://www.passionfroot.me)
+
+Workshops Analytics
+(https://www.ghost.io)
+
+About Me
+
+© hillinfo 2024
+
 Explore Other Skills:
 
 [Business Strategy] 
