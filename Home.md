@@ -6,7 +6,7 @@
 
 ![](https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/Screenshot%202024-11-08%20at%2017.02.37.jpg)
 
-## WHO
+## ABOUT ME
 
 
 |          |   
