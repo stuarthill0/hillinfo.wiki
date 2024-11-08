@@ -3,6 +3,9 @@
 <body>
 <div style="text-align: center;">
 <div align="center">
+
+![](https://github.com/stuarthill0/hillinfo/blob/main/blob/main/img/Screenshot%202024-11-08%20at%2017.02.37.jpg)
+
 ## Hello, me <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif">
 
 
