@@ -3,7 +3,7 @@
 <body>
 <div style="text-align: center;">
 <div align="center">
-<h2>Hello <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif"></h2>
+## Hello, me <img src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/gifs/wave.gif">
 
 
 |          |   
@@ -16,8 +16,60 @@
 
 
  
-## WHAT?
-This blog is part of a blog series, SAP’s operational Technical capabilities and module-based automation in the cloud​ and SAP xAI without privacy concerns.
+### WHAT?
+Welcome to our IT Services, in business-administration/enterprise-resource-planning-(erp) Est. 2004. 
+
+This blog is part of a blog series, operational Cloud Architecture which includes the following technical capabilities of SAP, OS/DB Migration, File Solutions and module-based automation in the cloud​ and xAI.
+
+| Role Title                                      | Quarter Posted | Status   | Application Link | Years of Experience | Keywords                                      |
+|-------------------------------------------------|----------------|----------|------------------|---------------------------|------------------------------------------------|
+| Program Manager III, SAP S/4HANA     | 2024Q4        | Active   |                  | 5                         | Insurance, Cloud, SAP BTP, OS/DB, AI, Web Tech,   |
+
+Client Organisational Model: Distributed 
+
+(Continued Previous Roles)
+| Role Title                                      | Quarter Posted | Status   | Application Link | Years of Experience | Keywords                                      |
+|-------------------------------------------------|----------------|----------|------------------|---------------------------|------------------------------------------------|
+| Program Manager III, SAP S/4HANA     | 2024Q4        | Active   |                  | 5                         | Energy, SAP R/3 NetWeaver, Customer Support, Administration SAP Basis, Release Management, Change Management   |
+
+
+C_CPI_2404
+SAP Certified Associate - Integration Developer
+
+CAP, xAI
+Gemini Advanced, 
+
+Explore Other Skills:
+
+[Business Strategy] 
+[Executive Management]
+[Business Management]
+[Product Management]
+[Business Development]
+[Business Intelligence (BI)]
+Show more
+
+Additional Resources:
+1. https://www.google.com/about/careers/applications
+2. Google’s Project Management Certification on Coursera here: https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbjFoamhXeWJ6N2VLa1otWkZyanA3YUNjZHhFd3xBQ3Jtc0tuWkI5NmtJcVU0cHFxOUlsbTE5RU9fRm5nSkhLdWRncXc3b3FHZHZRZ2c1dGcyTGtSWWVHdUNnTlVzcGZkZXZ0ajhlN09CQ2JNdUVNWWNMUmhuc3ZhZ1JlazdmQWNIRmlTUkJZNi1FV2REenAxVXphaw&q=https%3A%2F%2Fimp.i384100.net%2Fjs-project-management&v=EDkaQj7K5_c
+3. https://www.linkedin.com/pulse/topics/business-administration-s50111/enterprise-resource-planning-(erp)-s957/
+4. https://www.youtube.com/@sapdevs
+
+Database:
+HANA
+SAP Adaptive Server Enterprise (depreciated SAP Sybase ASE)
+Microsoft SQL Server 2016
+
+3200 persontagen betrieb
+2800 support
+2600 change management
+
+Phase/Los 1: Personalwirtschaft SUCCESSFACTORS, hcm) 2000 pt über 5 jahre
+Phase/Los 2: Erp finance, controlling, 4500 pt
+Phase Los 3: data analytics und reporting; 400 pt
+Phase/Los 4: innovation mit sap-bezug; 1800 pt
+
+
 Updated on September 13, 2024
 [ERP](https://github.com/stuarthill0/hillinfo/wiki/Home/_edit)/topics/erp)
 
@@ -33,16 +85,6 @@ To collaborate on the seamless functioning of SAP applications by various teams 
 To connect cases into end-to-end flows.
 To efficiently scale execution on demand.
 
-includes the following:
-
-3200 persontagen betrieb
-2800 support
-2600 change management
-
-Los 1: Personalwirtschaft SUCCESSFACTORS, hcm) 2000 pt über 5 jahre
-Los 2: Erp finance, controlling, 4500 pt
-Los 3: data analytics und reporting; 400 pt
-Los 4: innovation mit sap-bezug; 1800 pt
   
 
 Message servers
@@ -105,12 +147,6 @@ Using on-premise systems in your SAP Cloud Identity Services https://community.s
 
 
 
-### Service options
-
-|  |  | 
-| ------------- | ------------- |
-| SAP S/4HANA | SAP R/3 NetWeaver | 
-| Administration SAP Basis | Release, Change Management |
 
 ### Offerings
 Configuration 
