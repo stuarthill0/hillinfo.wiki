@@ -48,13 +48,14 @@ AI texttospeech Link list:
 CAP, xAI
 Gemini Advanced, 
 More..
-Apple- LM Studio
-Microsoft -
+Apple 
+1.LM Studio
+Microsoft
 1.https://learn.microsoft.com/en-us/azure/ai-services/speech-service/overview
-Google - 
+Google
 1.https://cloud.google.com/text-to-speech/docs/apis (eg.https://nextup.com/ivona/)
 2.https://cloud.google.com/speech-to-text/docs/transcribe-api 
-OpenSource -
+OpenSource
 1.https://huggingface.co/janhq/mistral
 
 or
