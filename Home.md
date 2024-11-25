@@ -24,16 +24,27 @@ Welcome to our IT Services, in business-administration/enterprise-resource-plann
 
 This blog is part of a blog series, operational Cloud Architecture which includes the following technical capabilities of SAP, OS/DB Migration, File Solutions and module-based automation in the cloud​ and xAI.
 
+(Previous Roles)
+
 | Role Title                                      | Quarter Posted | Status   | Application Link | Years of Experience | Keywords                                      |
 |-------------------------------------------------|----------------|----------|------------------|---------------------------|------------------------------------------------|
 | Program Manager III, SAP S/4HANA     | 2024Q4        | Active   |                  | 5                         | Insurance, Cloud, SAP BTP, OS/DB, AI, Web Tech,   |
+| Technical Solution Architect, SAP S/4HANA & R/3 NetWeaver     | 2014Q4        | Inactive   |                  | 5                         | Energy, Customer Support, Administration SAP Basis, Release Management, Change Management   |
 
 Client Organisational Model: Distributed 
 
-(Continued Previous Roles)
-| Role Title                                      | Quarter Posted | Status   | Application Link | Years of Experience | Keywords                                      |
+(Skills)
+| Skills                                      | Erfahrung | Beispiele   | Comment | Years of Experience | Keywords                                      |
 |-------------------------------------------------|----------------|----------|------------------|---------------------------|------------------------------------------------|
-| Technical Solution Architect, SAP S/4HANA & R/3 NetWeaver     | 2014Q4        | Inactive   |                  | 5                         | Energy, Customer Support, Administration SAP Basis, Release Management, Change Management   |
+| Wirtschaftsinformatik     | 2014Q4        | Unispital   |                  | 5                         | Health, Customer Support, Administration SAP Basis, Release Management, Change Management   |
+| Berufspraxis     | 2014Q4        | -   |                  | 5                         | -   |
+| Andere ERP (SAP, OpaccERP, MSDynamics, Abacus)     | 2014Q4        | -   |                  | 5                         | -   |
+| Business Analysis     | 2014Q4        | -   |                  | 5                         | -   |
+| Requirements     | 2014Q4        | -   |                  | 5                         | -   |
+| PMO     | 2014Q4        | -   |                  | 5                         | -   |
+| Transformation     | 2014Q4        | -   |                  | 5                         | -   |
+| Optimierung     | 2014Q4        | -   |                  | 5                         | -   |
+| Analytics     | 2014Q4        | -   |                  | 5                         | -   |
 
 
 C_CPI_2404
@@ -79,6 +90,7 @@ Explore Other Skills:
 [Business Development]
 [Business Intelligence (BI)]
 Show more
+
 
 Additional Resources:
 1. https://www.google.com/about/careers/applications
