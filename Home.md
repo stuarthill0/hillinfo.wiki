@@ -28,8 +28,8 @@ This blog is part of a blog series, operational Cloud Architecture which include
 
 | Role Title                                      | Quarter Posted | Status   | Application Link | Years of Experience | Keywords                                      |
 |-------------------------------------------------|----------------|----------|------------------|---------------------------|------------------------------------------------|
-| Program Manager III, SAP S/4HANA     | 2024Q4        | Active   |                  | 5                         | Insurance, Cloud, SAP BTP, OS/DB, AI, Web Tech,   |
-| Technical Solution Architect, SAP S/4HANA & R/3 NetWeaver     | 2014Q4        | Inactive   |                  | 5                         | Energy, Customer Support, Administration SAP Basis, Release Management, Change Management   |
+| Program Manager III, SAP S/4HANA, SAP S/4HANA & SAC SuccessFactors      | 2014Q4        | Active   |                  | 5                         | Marine propulsion equipment VeryLarge (2m cylinder, 23m cylinder shaft), Activate Methodology, Administration SAP Basis, Release Management, Change Management   |
+| Technical Solution Architect, SAP S/4HANA & R/3 NetWeaver  | 2024Q4        | Inactive   |                  | 5                         | Insurance, Cloud, SAP BTP, OS/DB, AI, Web Tech,   |
 
 Client Organisational Model: Distributed 
 
