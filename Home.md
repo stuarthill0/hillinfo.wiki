@@ -101,6 +101,8 @@ Additional Resources:
 
 https://assets.cdn.sap.com/agreements/product-policy/hec/roles-responsibilities/rise-with-sap-s4hana-cloud-private-edition-and-sap-erp-tailored-option-roles-and-responsibilities-english-v3-2025.pdf
 
+https://help.sap.com/docs/CENTRAL_BUSINESS_CONFIGURATION/55c9333eed324cd284f6c4e5dab8462f/5acc842d42f24657894779063d4c5360.html
+
 Database:
 HANA
 SAP Adaptive Server Enterprise (depreciated SAP Sybase ASE)
