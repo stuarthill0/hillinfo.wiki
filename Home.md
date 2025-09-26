@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html>
 <body>
-<div style="text-align: center;">
-<div align="center">
+<div style="text-align: left;">
+<div align="left">
 
 ## # < Back to HILL
 
