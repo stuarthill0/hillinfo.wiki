@@ -4,7 +4,7 @@
 <div style="text-align: center;">
 <div align="center">
 
-## In short
+## CHILL
 
 
 |          |   
@@ -17,7 +17,7 @@
 
 
  
-### WHAT?
+### In short
 Welcome to our IT Services, in business-administration/enterprise-resource-planning-(erp). 
 
 This blog is part of a blog series, operational Cloud Architecture which includes the following technical capabilities of SAP, OS/DB Migration, File Solutions and module-based automation in the cloud​ and xAI.
