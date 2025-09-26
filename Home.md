@@ -97,6 +97,8 @@ Additional Resources:
 3. https://www.linkedin.com/pulse/topics/business-administration-s50111/enterprise-resource-planning-(erp)-s957/
 4. https://www.youtube.com/@sapdevs
 
+"Cloudification Repository Viewer > Object Search" https://sap.github.io/abap-atc-cr-cv-s4hc/?version=objectReleaseInfo_PCELatest.json&states=notToBeReleased&objectTypes=TABL&q=bak
+
 Database:
 HANA
 SAP Adaptive Server Enterprise (depreciated SAP Sybase ASE)
