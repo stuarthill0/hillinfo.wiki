@@ -99,6 +99,8 @@ Additional Resources:
 
 "Cloudification Repository Viewer > Object Search" https://sap.github.io/abap-atc-cr-cv-s4hc/?version=objectReleaseInfo_PCELatest.json&states=notToBeReleased&objectTypes=TABL&q=bak
 
+https://assets.cdn.sap.com/agreements/product-policy/hec/roles-responsibilities/rise-with-sap-s4hana-cloud-private-edition-and-sap-erp-tailored-option-roles-and-responsibilities-english-v3-2025.pdf
+
 Database:
 HANA
 SAP Adaptive Server Enterprise (depreciated SAP Sybase ASE)
